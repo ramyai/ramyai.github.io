@@ -1,6 +1,6 @@
 ---
 title: Sanctuary
-year: 2023
+year: 2022
 affiliation: Glasgow School of Art classwork
 tools: 
     - Unity
