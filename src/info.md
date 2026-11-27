@@ -10,7 +10,7 @@ permalink: /info/
 
   <intro>
 
-I am a technical artist and HCI researcher pursuing PhD studies at Cornell University. I develop expressive systems inspired by the pursuit of <i>artistic flow</i>. I believe that our ability to experience sustained, embodied immersion is one of the most beautiful aspects of the human experience.
+I am a technical artist and HCI researcher pursuing PhD studies at Cornell University. I develop expressive systems inspired by the pursuit of <i>artistic flow</i>. I believe that our ability to remain open to the world as it continually reveals itself is one of the most beautiful aspects of human experience. 
 
 I have had the pleasure of working at Pixar Animation Studios, Lucasfilm and The University of Tokyo. My research has been generously supported by the Stamps President's Scholarship and the NSF-IRES program.
 
@@ -33,8 +33,11 @@ You can reach me at [reachramyaiyer@gmail.com](mailto:reachramyaiyer@gmail.com)
 
 - <b>September 2026:</b> I'm relocating to NYC to work out of Cornell Tech on beautiful Roosevelt Island
 
-- <b>May-July 2026:</b> My friends and I biked the [GDMBR](https://bikepacking.com/routes/great-divide-mountain-bike-route-gdmbr/) from the USA/Mexico border to Banff, Canada!
+- <b>May-July 2026:</b> My friends and I biked the [GDMBR](https://ramyaiyer.net/riding-the-divide/
+) from the USA/Mexico border to Banff, Canada!
 
 - <b>December 2025:</b> I graduated from Georgia Tech with a bachelors in Computer Science
 
 <div class="updates">
+
+

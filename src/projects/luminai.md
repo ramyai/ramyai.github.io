@@ -7,7 +7,6 @@ tools:
   - C#
   - Shader Graph
 keywords:
-  - featured
   - technical-art
   - research
   - live-media 
