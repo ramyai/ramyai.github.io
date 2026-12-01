@@ -15,7 +15,7 @@ background: "rgb(133, 73, 16)"
 
 <intro>
 
-Angelly, Spencer and myself rode 2700 miles over 2 1/2ish months from the Mexican border into Canada. The [Great Divide](https://bikepacking.com/routes/great-divide-mountain-bike-route-gdmbr/) is a gravel cycling route through some of America's most beautiful wilderness. We camped most nights and ocassionally passed through small towns, carrying everything we needed on our bikes. Reflections to come, but for now, do enjoy some pictures from the trip! Click on each photo for a caption. Things may take time to load ...
+Angelly, Spencer and myself rode 2700 miles over 2 1/2ish months from the Mexican border into Canada. The [Great Divide](https://bikepacking.com/routes/great-divide-mountain-bike-route-gdmbr/) is a gravel cycling route through some of America's most beautiful wilderness. We camped most nights and ocassionally passed through small towns, carrying everything we needed on our bikes. Click on each photo for a caption. Things may take time to load ...
 
 </intro>
 
@@ -26,7 +26,7 @@ Angelly, Spencer and myself rode 2700 miles over 2 1/2ish months from the Mexica
 
 <h3>photo gallery</h3>
 
-<body>(not pictured are the amazing people we met along the way, because that would be like 100 more photos...)</body>
+<body>(not pictured are the wonderful people we met along the way, because that would be like 100 more photos...)</body>
 
 
 <div class="photo-grid" data-folder="/images/gdmbr/" data-gallery="gdmbr">
@@ -53,19 +53,15 @@ Angelly, Spencer and myself rode 2700 miles over 2 1/2ish months from the Mexica
 
 38.png :: loved this MTB comic by William Nealy found in a bike shop along the way. we got chased by a handful of dogs, some friendly and others not so much... 
 
-
 6.jpg :: Spencer and Angelly approaching the Colorado border in Carson National Forest, NM...we climbed nearly 6000 ft this day and my legs stopped working :')
 
 7.jpg :: Spencer's steel fork got a rupture 15 miles out of Del Norte, CO. Heath happened to be collecting garbage in the area and kindly gave us a lift to pavement...we ended up biking to a welder and got everything patched up in no time!
-
 
 18.jpg :: Colorado's gorgeous Rio Grande National Forest
 
 3.jpeg :: a beautiful sunset at Dome Lake Campground, CO - photo taken by our dear friend Diane
 
 20.jpg :: another camp pic from Dome Lake, CO... it was the perfect evening
-
-18.jpg :: the gorgeous Rio Grande National Forest, CO
 
 35.jpg :: ~20 mph headwinds near Kremmling, CO
 
