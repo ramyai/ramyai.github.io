@@ -29,6 +29,8 @@ The paper is thin enough to hold a two-way projection. From my bed, my friends w
 
 ...this was all just an elaborate excuse to invite my friends over for a farewell party :')
 
+(this work is heavily inspired by work I found from Karyn Nakamura (karynnakamura.com !))
+
 <div class="media-embed">
   <iframe src="https://www.youtube.com/embed/55eTfs00Aog?si=CrTXpY1eWxBVeDBL" allowfullscreen></iframe>
   <p class="caption"></p>
