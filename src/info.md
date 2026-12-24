@@ -10,7 +10,7 @@ permalink: /info/
 
   <intro>
 
-I am a technical artist and HCI researcher pursuing PhD studies at Cornell University. I develop expressive systems inspired by the pursuit of <i>artistic flow</i>. I believe that our ability to remain open to the world as it continually reveals itself is one of the most beautiful aspects of human experience. 
+I am a technical artist and HCI researcher pursuing graduate studies at Cornell University. I develop expressive systems inspired by the pursuit of <i>artistic flow</i>. I believe that our ability to remain open to the world as it continually reveals itself is one of the most beautiful aspects of human experience. 
 
 I have had the pleasure of working at Pixar Animation Studios, Lucasfilm and The University of Tokyo. My research has been generously supported by the Stamps President's Scholarship and the NSF-IRES program.
 
